@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DHRUVIK'S AI ASSISTANT</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101522;
+    color: white;
+}
+
+header {
+    padding: 20px;
+    background: #171f30;
+    font-size: 23px;
+    font-weight: bold;
+    border-bottom: 1px solid #30394c;
+}
+
+main {
+    max-width: 750px;
+    margin: 80px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+p {
+    color: #aab4c5;
+}
+
+.chat-box {
+    margin-top: 40px;
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #39445a;
+    background: #202a3d;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+button {
+    padding: 15px 22px;
+    border: none;
+    border-radius: 12px;
+    background: #536dfe;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4057e8;
+}
+
+footer {
+    text-align: center;
+    color: #8993a5;
+    margin-top: 80px;
+}
+</style>
+</head>
+
+<body>
+
+<header>DP's DAGLO</header>
+
+<main>
+    <h1>Hello! 👋</h1>
+    <h2>How can I help you today?</h2>
+    <p>Your Personal AI Assistant</p>
+<div id="chatMessages"></div>
+    <div class="chat-box">
+        <input type="text" placeholder="Ask me anything...">
+        <button>Send ➤</button>
+    </div>
+</main>
+
+<footer>Powered by DP</footer>
+<script src="script.js"></script>
+</body>
+</html>
